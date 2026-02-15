@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Wife ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(135deg,#ffd6e6,#ffeaf3);
+  font-family:'Dancing Script',cursive;
+}
+
+/* Book */
+.book{
+  position:relative;
+  width:340px;
+  height:520px;
+  perspective:2000px;
+}
+
+/* Page */
+.page{
+  position:absolute;
+  width:100%;
+  height:100%;
+  transform-origin:left;
+  transform-style:preserve-3d;
+  transition:transform 1s ease;
+  cursor:pointer;
+}
+
+.page.flipped{
+  transform:rotateY(-180deg);
+}
+
+/* Front & Back */
+.front,.back{
+  position:absolute;
+  width:100%;
+  height:100%;
+  backface-visibility:hidden;
+  background:linear-gradient(#fff0f5,#ffe4ee);
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:28px;
+  box-sizing:border-box;
+}
+
+.back{
+  transform:rotateY(180deg);
+}
+
+/* Text */
+.text{
+  font-size:26px;
+  line-height:1.6;
+  color:#4a2b33;
+}
+
+/* GIF */
+.gif{
+  margin-top:20px;
+  width:80%;
+  max-width:240px;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+</style>
+</head>
+
+<body>
+
+<div class="book" id="book">
+
+<!-- PAGE 1 -->
+<div class="page">
+  <div class="front">
+    <div class="text">
+      My wife… Tuku ❤️<br><br>
+      I don’t like when even a tiny shadow touches your mood —  
+      especially when I know I’m the reason it did.
+    </div>
+  </div>
+  <div class="back"></div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+  <div class="front">
+    <div class="text">
+      You mean peace to me.<br>
+      You mean home to me.<br><br>
+      So when I feel distance in you —  
+      even a little —  
+      my heart immediately misses you.
+    </div>
+  </div>
+  <div class="back"></div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+  <div class="front">
+    <div class="text">
+      I never want to be the reason  
+      your softness fades for even a moment.<br><br>
+      You deserve gentleness,<br>
+      patience,<br>
+      and love — always.
+    </div>
+  </div>
+  <div class="back"></div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page">
+  <div class="front">
+    <div class="text">
+      If my words, my tone, or my moment  
+      ever felt heavy to you —<br><br>
+      I feel it too.<br>
+      And I never want your heart  
+      to carry anything because of me.
+    </div>
+  </div>
+  <div class="back"></div>
+</div>
+
+<!-- PAGE 5 APOLOGY -->
+<div class="page">
+  <div class="front">
+    <div class="text">
+      I’m sooooo soooo sorryyyyyyyyyyyyy  
+      my wifeeee 🥺
+    </div>
+  </div>
+  <div class="back"></div>
+</div>
+
+<!-- PAGE 6 FINAL -->
+<div class="page">
+  <div class="front">
+    <div class="text">
+      Your happiness matters to me  
+      more than my ego,<br>
+      more than being right,<br>
+      more than anything.<br><br>
+      Please forgive me ❤️
+      <br><br>
+      <img src="forgive.gif" class="gif">
+    </div>
+  </div>
+  <div class="back"></div>
+</div>
+
+</div>
+
+<script>
+const pages=document.querySelectorAll(".page");
+
+pages.forEach((page,index)=>{
+  page.addEventListener("click",()=>{
+    page.classList.add("flipped");
+  });
+});
+</script>
+
+</body>
+</html>
